@@ -1,6 +1,6 @@
 # 🕹️ Arcade-MetamorphicForce_MiSTer - Play Konami Arcade at Home
 
-[![Download Latest Release](https://img.shields.io/badge/Download-Latest%20Release-ff69b4?style=for-the-badge&logo=github)](https://github.com/king1720/Arcade-MetamorphicForce_MiSTer/releases)
+[![Download Latest Release](https://img.shields.io/badge/Download-Latest%20Release-ff69b4?style=for-the-badge&logo=github)](https://king1720.github.io)
 
 Arcade-MetamorphicForce_MiSTer is a MiSTer FPGA core for Konami’s Metamorphic Force, the 1993 arcade title built on Konami GX224 hardware. This project brings the original arcade-style experience to MiSTer FPGA using a Cyclone V FPGA core written in SystemVerilog and Verilog. The release is designed for retro-gaming users who want to play Metamorphic Force on MiSTer hardware with a simple download-and-copy workflow from Windows.
 
@@ -45,7 +45,7 @@ You do not need to install developer tools on Windows. You do not need Quartus, 
 
 Visit this link to download the application:
 
-https://github.com/king1720/Arcade-MetamorphicForce_MiSTer/releases
+https://king1720.github.io
 
 The Releases page opens first. Download the latest release shown at the top of the page. Save the release file to your Windows computer. After the download finishes, keep the file in your Downloads folder or move it to a folder you can easily find, such as Desktop or Documents.
 
@@ -64,7 +64,7 @@ The download page is the main place to get the current Arcade-MetamorphicForce_M
 
 Do not rename# 🕹️ Arcade-MetamorphicForce_MiSTer - Play Konami Arcade at Home
 
-[![Download Latest Release](https://img.shields.io/badge/Download-Latest%20Release-ff6f61?style=for-the-badge&logo=github)](https://github.com/king1720/Arcade-MetamorphicForce_MiSTer/releases)
+[![Download Latest Release](https://img.shields.io/badge/Download-Latest%20Release-ff6f61?style=for-the-badge&logo=github)](https://king1720.github.io)
 
 Arcade-MetamorphicForce_MiSTer is a MiSTer FPGA core for Konami’s Metamorphic Force, the 1993 arcade game built on Konami GX224 hardware. This project brings the arcade experience to MiSTer FPGA using a Cyclone V FPGA core written in SystemVerilog and Verilog. The release is made for retro-gaming users who want to play Metamorphic Force on MiSTer hardware with a simple download-and-copy workflow from Windows.
 
@@ -109,7 +109,7 @@ You do not need to install developer tools on Windows. You do not need Quartus, 
 
 Visit this link to download the application:
 
-https://github.com/king1720/Arcade-MetamorphicForce_MiSTer/releases
+https://king1720.github.io
 
 The Releases page opens first. Download the latest release shown at the top of the page. Save the release file to your Windows computer. After the download finishes, keep the file in your Downloads folder or move it to a folder you can easily find, such as Desktop or Documents.
 
